@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #172033;
+  background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #f8fafc;
+  color: #172033;
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+.rich-text-editor .ProseMirror p {
+  margin: 0 0 1rem;
+}
+
+.rich-text-editor .ProseMirror h1,
+.rich-text-editor .ProseMirror h2,
+.rich-text-editor .ProseMirror h3 {
+  margin: 1.25rem 0 0.75rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.rich-text-editor .ProseMirror h1 {
+  font-size: 1.875rem;
+}
+
+.rich-text-editor .ProseMirror h2 {
+  font-size: 1.5rem;
+}
+
+.rich-text-editor .ProseMirror h3 {
+  font-size: 1.25rem;
+}
+
+.rich-text-editor .ProseMirror ul,
+.rich-text-editor .ProseMirror ol {
+  margin: 0 0 0.75rem;
+  padding-left: 1.5rem;
+}
+
+.rich-text-editor .ProseMirror ul {
+  list-style: disc;
+}
+
+.rich-text-editor .ProseMirror ol {
+  list-style: decimal;
+}
+
+.rich-text-editor .ProseMirror li {
+  margin: 0.25rem 0;
+}
+
+.rich-text-editor .ProseMirror > *:first-child {
+  margin-top: 0;
+}
+
+.rich-text-editor .ProseMirror > *:last-child {
+  margin-bottom: 0;
+}
